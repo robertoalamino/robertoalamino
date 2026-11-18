@@ -7,21 +7,27 @@ My work connects statistical physics, mathematical modelling and machine learnin
 
 This profile brings together applied machine learning projects, scientific simulations and explorations of the mathematical foundations of AI.
 
-## Selected work
+## Standalone projects
 
 ### Credit risk modelling and probability calibration
 
-[Underwriting ML Platform](https://github.com/robertoalamino/underwriting-ml-platform)
-
 A developing machine learning project investigating credit risk, chronological validation and the reliability of predicted probabilities. The current implementation includes a logistic regression baseline, calibration experiments and automated tests, with further ML engineering and MLOps development planned.
 
-### Agent-based modelling of antimicrobial resistance
+[Underwriting ML Platform](https://github.com/robertoalamino/underwriting-ml-platform)
 
-[AMR reproducibility review](https://github.com/robertoalamino/AMR/tree/reproducibility-review)
+## Academic papers and research code
 
-Agent-based simulations in C exploring how antimicrobial resistance evolves during treatment and how it changes after treatment ends. The reproducibility review includes the historical baseline, a corrected implementation, and instructions for rerunning simulations and regenerating figures.
+### Statistical asymmetry: an entropic measure of symmetry
 
-[Versioned release and data](https://github.com/robertoalamino/AMR/releases/tag/reproducibility-v1.0.0) · [Original code](https://github.com/robertoalamino/AMR/tree/master)
+Introduces an entropy-based measure of how far a system departs from symmetry under a set of transformations. The companion repository includes notebooks for reproducing the paper’s figures and tables, simulation code and a computational methods guide.
+
+[Read the paper: doi.org/10.1088/2632-072X/ae0972](https://doi.org/10.1088/2632-072X/ae0972) · [Code and reproducibility guide](https://github.com/robertoalamino/statistical-asymmetry)
+
+### An agent-based lattice model for the emergence of anti-microbial resistance
+
+Agent-based simulations in C explore how antimicrobial resistance emerges during treatment and how it changes after treatment ends. The reproducibility review includes the historical baseline, a corrected implementation and instructions for rerunning the simulations and regenerating figures.
+
+[Read the paper: doi.org/10.1016/j.jtbi.2019.110080](https://doi.org/10.1016/j.jtbi.2019.110080) · [Reproducibility review](https://github.com/robertoalamino/AMR/tree/reproducibility-review) · [Versioned release and data](https://github.com/robertoalamino/AMR/releases/tag/reproducibility-v1.0.0) · [Original code](https://github.com/robertoalamino/AMR/tree/master)
 
 ## Areas of interest
 
