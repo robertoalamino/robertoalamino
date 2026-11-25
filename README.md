@@ -17,6 +17,12 @@ A developing machine learning project investigating credit risk, chronological v
 
 ## Academic papers and research code
 
+### When does PCA recover the magnetisation?
+
+Investigates when principal component analysis recovers the magnetisation direction in the ferromagnetic Ising model, showing how graph structure affects alignment on periodic lattices and trees. The companion repository includes simulation and analysis code, reproduction instructions, mathematical clarifications and documented reproduction limits.
+
+[Read the paper: doi.org/10.1088/1742-5468/aec121](https://doi.org/10.1088/1742-5468/aec121) · [Code and reproducibility guide](https://github.com/robertoalamino/pca-ising)
+
 ### Statistical asymmetry: an entropic measure of symmetry
 
 Introduces an entropy-based measure of how far a system departs from symmetry under a set of transformations. The companion repository includes notebooks for reproducing the paper’s figures and tables, simulation code and a computational methods guide.
