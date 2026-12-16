@@ -15,6 +15,16 @@ A developing machine learning project investigating credit risk, chronological v
 
 [Underwriting ML Platform](https://github.com/robertoalamino/underwriting-ml-platform)
 
+### Paper Organiser
+
+An open-source Python tool that proposes consistent filenames for academic
+PDFs. It uses a local language model through Ollama to identify papers and
+extract bibliographic information. The HTML review report shows the text
+used to support each proposed year, so users can check the evidence and
+preview filename changes before applying them.
+
+[Paper Organiser](https://github.com/robertoalamino/paper-organiser)
+
 ## Academic papers and research code
 
 ### When does PCA recover the magnetisation?
