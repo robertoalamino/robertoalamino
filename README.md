@@ -39,6 +39,12 @@ Introduces an entropy-based measure of how far a system departs from symmetry un
 
 [Read the paper: doi.org/10.1088/2632-072X/ae0972](https://doi.org/10.1088/2632-072X/ae0972) · [Code and reproducibility guide](https://github.com/robertoalamino/statistical-asymmetry)
 
+### Collapse and the interplay between essentiality and impact in socioecological systems
+
+Uses an agent-based model to study how consumption choices affect environmental and social collapse. The Python companion includes scripts to regenerate the figures, an addendum documenting the resource-update correction, and a comparison of the Gaussian approximation with an exact discrete calculation and 2,000 simulation repetitions.
+
+[Read the paper: doi.org/10.1103/PhysRevE.107.054201](https://doi.org/10.1103/PhysRevE.107.054201) · [Code and reproducibility guide](https://github.com/robertoalamino/sueland-collapse) · [Addendum](https://github.com/robertoalamino/sueland-collapse/blob/main/docs/addendum.md)
+
 ### An agent-based lattice model for the emergence of anti-microbial resistance
 
 Agent-based simulations in C explore how antimicrobial resistance emerges during treatment and how it changes after treatment ends. The reproducibility review includes the historical baseline, a corrected implementation and instructions for rerunning the simulations and regenerating figures.
